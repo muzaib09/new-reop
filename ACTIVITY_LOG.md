@@ -14,3 +14,4 @@
 - 2026-11-30 12:00 PKT — scheduled activity update
 - 2026-11-30 18:00 PKT — scheduled activity update
 - 2026-12-01 12:00 PKT — scheduled activity update
+- 2026-12-01 18:00 PKT — scheduled activity update
